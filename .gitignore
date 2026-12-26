@@ -1,0 +1,5 @@
+# Ignore applicant-uploaded documents
+/ccams/addressproof/*
+!/ccams/addressproof/.gitkeep
+/ccams/pancard/*
+!/ccams/pancard/.gitkeep
